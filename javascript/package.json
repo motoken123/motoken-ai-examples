@@ -1,0 +1,9 @@
+{
+  "name": "motoken-examples",
+  "version": "1.0.0",
+  "description": "MoToken AI JavaScript examples",
+  "type": "module",
+  "dependencies": {
+    "openai": "^4.0.0"
+  }
+}
